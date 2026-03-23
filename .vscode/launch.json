@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-HothaiphongApplication<hothaiphong>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "hothaiphong.hothaiphong.HothaiphongApplication",
+            "projectName": "hothaiphong",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< hothaiphong:hothaiphong >-----------------------
+[INFO] Building hothaiphong 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.3:run (default-cli) > test-compile @ hothaiphong >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ hothaiphong ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ hothaiphong ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ hothaiphong ---
+[INFO] skip non existing resourceDirectory D:\CONGCU\hothaiphong\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ hothaiphong ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.3:run (default-cli) < test-compile @ hothaiphong <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.3:run (default-cli) @ hothaiphong ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.3)
+
+2026-03-09T14:36:59.491+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] h.hothaiphong.HothaiphongApplication     : Starting HothaiphongApplication using Java 25.0.1 with PID 21280 (D:\CONGCU\hothaiphong\target\classes started by Phong in D:\CONGCU\hothaiphong)
+2026-03-09T14:36:59.493+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] h.hothaiphong.HothaiphongApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-03-09T14:36:59.531+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-09T14:36:59.531+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-09T14:37:00.160+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-09T14:37:00.172+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-09T14:37:00.172+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-09T14:37:00.200+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 668 ms
+2026-03-09T14:37:00.473+07:00  WARN 21280 --- [hothaiphong] [  restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-03-09T14:37:00.481+07:00  INFO 21280 --- [hothaiphong] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-09T14:37:00.491+07:00 ERROR 21280 --- [hothaiphong] [  restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.814 s
+[INFO] Finished at: 2026-03-09T14:37:00+07:00
+[INFO] ------------------------------------------------------------------------
